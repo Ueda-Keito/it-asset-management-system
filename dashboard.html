@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<title>
+    社内管理システム
+</title>
+
+<link
+    rel="stylesheet"
+    href="dashboard.css">
+
+
+</head>
+
+<body>
+
+
+<!-- ヘッダー -->
+
+<div class="header">
+
+    <h1>
+        社内管理システム
+    </h1>
+
+    <button id="logoutBtn">
+        ログアウト
+    </button>
+
+</div>
+
+
+<!-- ダッシュボード -->
+
+<div class="section">
+
+    <h2>
+        ダッシュボード
+    </h2>
+
+    <div id="dashboard">
+
+        <p>
+            総社員数：
+            <span id="employeeCount"></span>
+        </p>
+
+        <p>
+            総IT資産数：
+            <span id="assetCount"></span>
+        </p>
+
+        <p>
+            未割当資産数：
+            <span id="unassignedCount"></span>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- 社員管理 -->
+
+<div class="section">
+
+    <h2>
+        社員管理
+    </h2>
+
+    <h3>
+        社員検索
+    </h3>
+
+    <div class="toolbar">
+
+        <input
+            id="searchInput"
+            placeholder="社員番号・氏名で検索">
+
+        <button id="searchBtn">
+            検索
+        </button>
+
+        <button id="resetBtn">
+            全件表示
+        </button>
+
+    </div>
+
+    <p id="resultCount"></p>
+
+    <h3>
+        社員一覧
+    </h3>
+
+    <div class="toolbar">
+
+        <button id="sortEmpNoBtn">
+            社員番号順
+        </button>
+
+        <button id="sortNameBtn">
+            氏名順
+        </button>
+
+        <button id="sortDepartmentBtn">
+            部署順
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>社員番号</th>
+                <th>氏名</th>
+                <th>フリガナ</th>
+                <th>部署</th>
+                <th>操作</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="employeeTable">
+        </tbody>
+
+    </table>
+
+    <div id="employeePagination">
+
+        <button id="prevPageBtn">
+            前へ
+        </button>
+
+        <span id="pageInfo"></span>
+
+        <button id="nextPageBtn">
+            次へ
+        </button>
+
+    </div>
+
+    <div class="export-toolbar">
+
+        <button id="exportEmployeeBtn">
+            CSV出力
+        </button>
+
+        <button id="exportEmployeeExcelBtn">
+            Excel出力
+        </button>
+
+    </div>
+
+    <h3>
+        社員登録
+    </h3>
+
+    <div
+        id="employeeForm"
+        class="form-toolbar">
+
+        <input
+            id="empNo"
+            placeholder="社員番号">
+
+        <input
+            id="empName"
+            placeholder="氏名">
+
+        <input
+            id="kana"
+            placeholder="フリガナ">
+
+        <input
+            id="department"
+            placeholder="部署">
+
+        <button
+            id="addEmployeeBtn"
+            class="primary-btn"
+            type="button">
+
+            登録
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- IT資産管理 -->
+
+<div class="section">
+
+    <h2>
+        IT資産管理
+    </h2>
+
+    <h3>
+        IT資産検索
+    </h3>
+
+    <div class="toolbar">
+
+        <input
+            id="assetSearchInput"
+            placeholder="管理番号・機器名で検索">
+
+        <button id="assetSearchBtn">
+            検索
+        </button>
+
+        <button id="assetResetBtn">
+            全件表示
+        </button>
+
+    </div>
+
+    <p id="assetResultCount"></p>
+
+    <h3>
+        IT資産一覧
+    </h3>
+
+    <div class="toolbar">
+
+        <button id="sortAssetNoBtn">
+            管理番号順
+        </button>
+
+        <button id="sortAssetNameBtn">
+            機器名順
+        </button>
+
+        <button id="sortAssetEmpNoBtn">
+            社員番号順
+        </button>
+
+        <button id="sortAssetEmpKanaBtn">
+            利用者順
+        </button>
+
+        <button id="sortAssetStatusBtn">
+            状態順
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>管理番号</th>
+                <th>機器名</th>
+                <th>社員番号</th>
+                <th>利用者</th>
+                <th>状態</th>
+                <th>操作</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="assetTable">
+        </tbody>
+
+    </table>
+
+    <div id="assetPagination">
+
+        <button id="assetPrevPageBtn">
+            前へ
+        </button>
+
+        <span id="assetPageInfo"></span>
+
+        <button id="assetNextPageBtn">
+            次へ
+        </button>
+
+    </div>
+
+    <div class="export-toolbar">
+
+        <button id="exportAssetBtn">
+            CSV出力
+        </button>
+
+        <button id="exportAssetExcelBtn">
+            Excel出力
+        </button>
+
+    </div>
+
+    <h3>
+        IT資産登録
+    </h3>
+
+    <div
+        id="assetForm"
+        class="form-toolbar">
+
+        <input
+            id="assetNo"
+            placeholder="管理番号">
+
+        <input
+            id="assetName"
+            placeholder="機器名">
+
+        <input
+            id="assetEmpNo"
+            placeholder="社員番号">
+
+        <button
+            id="addAssetBtn"
+            class="primary-btn"
+            type="button">
+
+            登録
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- 貸出履歴 -->
+
+<div class="section">
+
+    <h2>
+        貸出履歴
+    </h2>
+
+    <button onclick="location.href='history.html'">
+        履歴を見る
+    </button>
+
+</div>
+
+
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+
+<script src="api.js"></script>
+
+<script src="ui-key-control.js"></script>
+
+<script src="employees.js"></script>
+<script src="assets.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

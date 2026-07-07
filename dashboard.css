@@ -1,0 +1,615 @@
+/* ==============================
+   全体
+============================== */
+
+body {
+
+    font-family:
+    "Yu Gothic UI",
+    "Yu Gothic",
+    sans-serif;
+
+    background: #f7f5f2;
+
+    color: #3f3a36;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 40px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==============================
+   ヘッダー
+============================== */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 40px;
+
+    padding-bottom: 20px;
+
+    border-bottom:
+    3px solid #d4b04c;
+
+}
+
+
+/* ==============================
+   タイトル
+============================== */
+
+h1 {
+
+    margin: 0;
+
+    font-size: 40px;
+
+    font-weight: 700;
+
+    color: #4a443f;
+
+}
+
+
+/* ==============================
+   セクション
+============================== */
+
+.section {
+
+    background: white;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    border-radius: 16px;
+
+    border: 1px solid #ebe6df;
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,0.05);
+
+}
+
+
+/* ==============================
+   見出し
+============================== */
+
+h2 {
+
+    margin-top: 0;
+
+    margin-bottom: 25px;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #4a443f;
+
+    padding-left: 12px;
+
+    border-left:
+    5px solid #d4b04c;
+
+}
+
+h3 {
+
+    margin-top: 35px;
+
+    margin-bottom: 15px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: #5a524c;
+
+}
+
+
+/* ==============================
+   ツールバー
+============================== */
+
+.toolbar {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+    padding: 15px;
+
+    background: #faf8f5;
+
+    border: 1px solid #ebe6df;
+
+    border-radius: 10px;
+
+}
+
+
+/* ==============================
+   出力ツールバー
+============================== */
+
+.export-toolbar {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+/* ==============================
+   フォームツールバー
+============================== */
+
+.form-toolbar {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    align-items: center;
+
+    margin-top: 15px;
+
+    padding: 15px;
+
+    background: #fdfcf9;
+
+    border: 1px solid #ebe6df;
+
+    border-left: 4px solid #d4b04c;
+
+    border-radius: 10px;
+
+}
+
+
+/* ==============================
+   ボタン
+============================== */
+
+button {
+
+    background: white;
+
+    color: #3f3a36;
+
+    border: 1px solid #d8d1c8;
+
+    border-radius: 8px;
+
+    padding: 10px 16px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    font-weight: 600;
+
+}
+
+button:hover {
+
+    background: #f3ebd2;
+
+    border-color: #d4b04c;
+
+}
+
+
+/* ==============================
+   強調ボタン（登録）
+============================== */
+
+.primary-btn {
+
+    background: #d4b04c;
+
+    border-color: #c49a2f;
+
+    color: white;
+
+    font-weight: 700;
+
+}
+
+.primary-btn:hover {
+
+    background: #c49a2f;
+
+}
+
+
+/* ==============================
+   入力欄
+============================== */
+
+input {
+
+    padding: 10px 12px;
+
+    border: 1px solid #ddd7cf;
+
+    border-radius: 8px;
+
+    background: white;
+
+    min-width: 220px;
+
+    transition: 0.2s;
+
+}
+
+input:focus {
+
+    outline: none;
+
+    border-color: #d4b04c;
+
+    box-shadow:
+    0 0 0 3px rgba(212,176,76,0.15);
+
+}
+
+
+/* ==============================
+   ダッシュボード
+============================== */
+
+#dashboard {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+#dashboard p {
+
+    background: #faf8f5;
+
+    padding: 20px;
+
+    min-width: 220px;
+
+    border-radius: 12px;
+
+    border-top: 4px solid #d4b04c;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+    margin: 0;
+
+    font-weight: 600;
+
+    font-size: 16px;
+
+}
+
+#dashboard span {
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    color: #4a443f;
+
+}
+
+
+/* ==============================
+   テーブル
+============================== */
+
+table {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+
+}
+
+th {
+
+    background: #f3ebd2;
+
+    padding: 14px;
+
+    text-align: left;
+
+    font-weight: 700;
+
+}
+
+td {
+
+    padding: 12px;
+
+}
+
+th,
+td {
+
+    border-bottom: 1px solid #ebe6df;
+
+}
+
+
+/* ==============================
+   テーブルホバー
+============================== */
+
+tbody tr:hover {
+
+    background: #faf8f5;
+
+}
+
+
+/* ==============================
+   ページネーション
+============================== */
+
+#employeePagination,
+#assetPagination {
+
+    margin-top: 15px;
+
+    display: flex;
+
+    gap: 10px;
+
+    align-items: center;
+
+}
+
+#pageInfo,
+#assetPageInfo {
+
+    font-weight: 600;
+
+    color: #b18f2d;
+
+}
+
+
+/* ==============================
+   検索結果
+============================== */
+
+#resultCount,
+#assetResultCount {
+
+    margin-top: 10px;
+
+    color: #b18f2d;
+
+    font-weight: 600;
+
+}
+
+
+/* ==============================
+   フォーム
+============================== */
+
+#employeeForm,
+#assetForm {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+}
+
+
+/* ==============================
+   出力ボタン（薄い金色）
+============================== */
+
+.export-toolbar button {
+
+    background: #f6f1df;
+
+    border: 1px solid #e3d39a;
+
+}
+
+.export-toolbar button:hover {
+
+    background: #efe2b8;
+
+    border-color: #d4b04c;
+
+}
+
+
+/* ==============================
+   段落
+============================== */
+
+p {
+
+    color: #6d655d;
+
+}
+
+
+/* ==============================
+   レスポンシブ
+============================== */
+
+@media (max-width: 900px) {
+
+    body {
+
+        padding: 20px;
+
+    }
+
+    .header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        align-items: flex-start;
+
+    }
+
+    .toolbar {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .export-toolbar {
+
+        flex-direction: column;
+
+    }
+
+    #dashboard {
+
+        flex-direction: column;
+
+    }
+
+    #employeeForm,
+    #assetForm {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+}
+
+/* ==============================
+   社員詳細ページ
+============================== */
+
+.detail-box {
+
+    background: #faf8f5;
+
+    border: 1px solid #ebe6df;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+}
+
+
+/* 社員情報の中身（JSで出る想定） */
+.detail-box p {
+
+    margin: 8px 0;
+
+    font-weight: 600;
+
+    color: #4a443f;
+
+}
+
+
+/* 資産リスト */
+.asset-list {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+
+/* 資産1件 */
+.asset-list li {
+
+    background: white;
+
+    border: 1px solid #ebe6df;
+
+    border-left: 4px solid #d4b04c;
+
+    padding: 12px 14px;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+
+    font-weight: 500;
+
+    color: #3f3a36;
+
+}
+
+
+/* 戻るボタンエリア */
+.back-area {
+
+    margin-top: 20px;
+
+}

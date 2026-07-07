@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>
+        貸出履歴
+    </title>
+
+    <link rel="stylesheet" href="history.css">
+
+</head>
+
+<body>
+
+    <div class="header">
+
+        <h1>
+            貸出履歴
+        </h1>
+
+        <button onclick="location.href='dashboard.html'">
+            戻る
+        </button>
+
+    </div>
+
+    <div class="section">
+
+    <table>
+        <thead>
+            <tr>
+                <th>日時</th>
+                <th>管理番号</th>
+                <th>社員番号</th>
+                <th>社員名</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+
+        <tbody id="historyTable"></tbody>
+    </table>   
+
+    </div>
+
+    <script src="api.js"></script>
+    <script src="history.js"></script>
+
+</body>
+
+</html>

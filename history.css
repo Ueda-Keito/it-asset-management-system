@@ -1,0 +1,191 @@
+/* ==============================
+   全体
+============================== */
+
+body {
+
+    font-family:
+    "Yu Gothic UI",
+    "Yu Gothic",
+    sans-serif;
+
+    background: #f7f5f2;
+
+    color: #3f3a36;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 40px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==============================
+   ヘッダー
+============================== */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 3px solid #d4b04c;
+
+}
+
+.header h1 {
+
+    margin: 0;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    color: #4a443f;
+
+}
+
+
+/* ==============================
+   セクション
+============================== */
+
+.section {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    border: 1px solid #ebe6df;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+
+}
+
+
+/* ==============================
+   ボタン
+============================== */
+
+button {
+
+    background: white;
+
+    color: #3f3a36;
+
+    border: 1px solid #d8d1c8;
+
+    border-radius: 8px;
+
+    padding: 10px 16px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+
+}
+
+button:hover {
+
+    background: #f3ebd2;
+
+    border-color: #d4b04c;
+
+}
+
+
+/* ==============================
+   テーブル
+============================== */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+
+}
+
+th {
+
+    background: #f3ebd2;
+
+    padding: 14px;
+
+    text-align: left;
+
+    font-weight: 700;
+
+}
+
+td {
+
+    padding: 12px;
+
+}
+
+th,
+td {
+
+    border-bottom: 1px solid #ebe6df;
+
+}
+
+
+/* ==============================
+   ホバー
+============================== */
+
+tbody tr:hover {
+
+    background: #faf8f5;
+
+}
+
+
+/* ==============================
+   レスポンシブ
+============================== */
+
+@media (max-width: 900px) {
+
+    body {
+
+        padding: 20px;
+
+    }
+
+    .header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+}
